@@ -1,0 +1,8 @@
+name = "911"
+version = "1.5.1"
+author = "CluckinDev"
+description = "Police, Ambulance, Tow Truck and Fire Department contacts in your phone, and a few extra patrols."
+library = "libpolice_911.so"
+requires = ["vise"]
+enabled = true
+abi = "1.0"
